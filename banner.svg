@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Magzhan Koilybai — security-focused full-stack developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#0f1a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+
+  <!-- shield -->
+  <g transform="translate(930 62)">
+    <path d="M90 0 L170 30 V88 C170 140 136 172 90 186 C44 172 10 140 10 88 V30 Z"
+          fill="none" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M90 22 L150 45 V90 C150 129 125 153 90 164 C55 153 30 129 30 90 V45 Z"
+          fill="#2dd4bf" fill-opacity="0.06" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1"/>
+    <path d="M60 94 L82 116 L124 70" fill="none" stroke="#2dd4bf" stroke-width="6"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g font-family="'Segoe UI', 'Inter', -apple-system, Helvetica, Arial, sans-serif">
+    <text x="72" y="92" fill="#2dd4bf" font-size="15" letter-spacing="3" font-weight="600">SHYMKENT · KAZAKHSTAN</text>
+    <text x="70" y="152" fill="#f8fafc" font-size="56" font-weight="700">Magzhan Koilybai</text>
+    <text x="72" y="196" fill="#cbd5e1" font-size="22">Security-focused full-stack developer</text>
+    <text x="72" y="234" fill="#8191a8" font-size="17" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace">
+      &gt; building tools that catch attacks and patch the code themselves<tspan fill="#2dd4bf">_<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan>
+    </text>
+  </g>
+
+  <rect x="72" y="258" width="120" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
