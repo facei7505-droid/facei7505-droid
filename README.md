@@ -1,60 +1,37 @@
-<h1 align="center">Hi, I'm Magzhan 👋</h1>
+### Magzhan Koilybai
 
-<p align="center">
-  <b>18 y.o. full-stack developer from Kazakhstan 🇰🇿 · into pentesting and web security</b><br/>
-  I build products end to end: web apps, Web3, AI integrations, and browser games. Most of them started at hackathons and accelerators.
-</p>
+Security-focused full-stack developer from Shymkent, Kazakhstan.  
+I build tools that catch attacks and fix the vulnerable code on their own.
 
-<p align="center">
-  <a href="mailto:facei7505@gmail.com"><img src="https://img.shields.io/badge/Email-facei7505%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://t.me/makakke4"><img src="https://img.shields.io/badge/Telegram-@makakke4-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <img src="https://img.shields.io/badge/Open%20to-internships-2ea44f?style=for-the-badge" alt="Open to internships"/>
-</p>
+[Email](mailto:facei7505@gmail.com) · [Telegram](https://t.me/makakke4) · open to internships in pentesting, SOC, and backend
 
 ---
 
-### 👨‍💻 About me
+**Security**
 
-- 🎓 **Education:** NIS Karatau (Nazarbayev Intellectual School)
-- 🎯 **Looking for:** internships in **full-stack development** or **penetration testing**
-- 🛡️ **Security:** web application pentesting
-- 🏆 **Hackathons and programs:** Solana Create Shymkent 2026 (Colosseum), G-TON 2026 (Smart City Kazakhstan), VentureHack 2026, WIT Teens Hackathon
-- 🌍 **Languages:** Kazakh · Russian · English
+- **[Aegis](https://github.com/facei7505-droid/Aegis)**: self-healing application security. It blocks an attack, finds the line of code the attack went through, patches it, and re-runs the exploit to prove the fix works. Ships as an edge proxy for small-business sites. `Python` `Flask/Django/FastAPI` `libinjection` `OWASP CRS` `Claude`
+- **[AI-NIDS Research](https://github.com/facei7505-droid/AI-NIDS-Research)**: a reproducible audit of false alarms and evaluation artifacts in ML network intrusion detection (UNSW-NB15). Every result comes with executed benchmarks and hashes. `Python` `scikit-learn` `pytest` `CI`
+- **[ПРУФ · SafeNet KZ](https://github.com/facei7505-droid/maga-safe)**: a workspace for financial-fraud analysts. It finds paid giveaways, hidden casino ads, and pyramid schemes in KZ social media, links copies of the same scam evidence (OCR, perceptual hashing, MinHash), and builds case graphs. `FastAPI` `OCR` `NetworkX` `Telegram` `Chrome extension`
+- **[Qorgan](https://github.com/facei7505-droid/korgan)**: anti-fraud scoring for bank transfers. It combines the phone-call signal, in-app behavior, and scammer intel to decide whether to let a transfer through, ask the client, delay it, or stop it. `FastAPI` `PostgreSQL` `React` `aiogram`
 
-### 🛠️ Tech stack
+**Products**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,html,css,threejs&perline=9" alt="Frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,rust,supabase,postgres,docker,vercel&perline=8" alt="Backend and tools" />
-</p>
+- **[Rastau](https://github.com/facei7505-droid/RASTAU.KZ)** · [demo](https://rastau-kz.vercel.app): city governments pay contractors only for work proven by verified on-site photos, with a hash-chained audit log. Built at the G-TON 2026 accelerator. `Preact` `Supabase` `PostgreSQL` `MediaPipe`
+- **[Holdback](https://github.com/facei7505-droid/HOLD-BACK)** · [demo](https://holdback-gamma.vercel.app): a keyless on-chain vault for construction retention money, deployed on devnet. Built at Solana Create Shymkent 2026 (Colosseum). `Rust` `Anchor` `Solana`
+- **[Ashen Kingdoms](https://github.com/facei7505-droid/LOTR)** · [play](https://facei7505-droid.github.io/LOTR/): a 3D real-time strategy game in the browser with online multiplayer, on a custom engine. `JavaScript` `three.js` `WebGL`
 
-| Area | Tools |
-|---|---|
-| **Frontend** | TypeScript, React, Preact, Next.js (App Router), Vue 3, Tailwind CSS, Leaflet, PWA |
-| **Backend** | Python (FastAPI, Flask), Node.js, Supabase (PostgreSQL, Auth, Storage, Edge Functions), REST, JWT, Docker |
-| **Web3** | Solana, Rust + Anchor, SPL Token / Token-2022, Solana Actions (Blinks), Phantom |
-| **3D and games** | three.js / WebGL, react-three-fiber, procedural generation, real-time multiplayer |
-| **AI and CV** | LLM integration (Gemini, OpenAI-compatible APIs), structured outputs, MediaPipe on-device face blurring |
-| **Security** | Web app pentesting, tamper-evident hash-chained logs, server-side secrets, CSP |
-| **Testing and tooling** | Playwright, pytest, Anchor tests, GitHub Actions CI, Vercel, GitHub Pages |
+**Team projects**
 
-### 🚀 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🏗️ **[Rastau](https://github.com/facei7505-droid/RASTAU.KZ)** · [demo ↗](https://rastau-kz.vercel.app) | **G-TON 2026 accelerator (Smart City Kazakhstan).** City governments pay contractors only for work proven by on-site photos: GPS and time checks, duplicate detection, before/after acceptance, and a hash-chained audit log | Preact, Supabase, PostgreSQL, Leaflet, MediaPipe, PWA |
-| 🔒 **[Holdback](https://github.com/facei7505-droid/HOLD-BACK)** · [demo ↗](https://holdback-gamma.vercel.app) | **Solana Create Shymkent 2026 / Colosseum.** A keyless on-chain vault for construction retention money: automatic 95/5 split, partial defect freezes, sellable claims, and a permissionless release. Deployed on devnet | Rust, Anchor, Solana, SPL Token-2022, CI |
-| 🏰 **[Ashen Kingdoms](https://github.com/facei7505-droid/LOTR)** · [play ▶](https://facei7505-droid.github.io/LOTR/) | A 3D real-time strategy game in the browser: 6 factions, heroes, online multiplayer, AI opponent. Custom engine, about 8.6k lines of JS | JavaScript, three.js, WebGL, PWA, Playwright |
-| 🏙️ **[Shymkent Hub](https://github.com/facei7505-droid/shymhub)** · [demo ↗](https://shymhub.vercel.app/) | A civic platform where residents rank city problems head-to-head with an Elo rating, shown on a city map | React, TypeScript, FastAPI, JWT, Docker |
-
-### 🤝 Team projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🧑‍🔧 **[SynapKor](https://github.com/arna0/synapk0r)** · [demo ▶](https://arna0.github.io/synapk0r/) | **VentureHack 2026, EdTech track.** A first-person 3D career simulator: try a job (IT engineer, doctor, safety engineer, barista) and get a skills report. Tested with real users | JavaScript, 3D in the browser, backend + mobile |
-| ✅ **[Senim](https://github.com/ruhahah/Senim)** | **WIT Teens Hackathon, AI Trust case.** Fact-checks AI answers in kk/ru/en: splits a text into claims and checks each one against sources (Wikipedia, DOI registry) with NLI | Python, FastAPI, LLM, NLI, OCR, Docker |
-| 🏫 **[second-team-hack](https://github.com/Bebdyshev/second-team-hack)** | Hackathon team project. I worked on the Go backend: authentication, data models, and the core API endpoints | Go, REST API |
+- **[SynapKor](https://github.com/arna0/synapk0r)**: a 3D career simulator (VentureHack 2026)
+- **[Senim](https://github.com/ruhahah/Senim)**: a fact-checker for AI answers in kk/ru/en (WIT Teens Hackathon)
+- **[second-team-hack](https://github.com/Bebdyshev/second-team-hack)**: the Go backend (auth, data models, API)
 
 ---
 
-<p align="center"><i>Have an internship or a project in mind? Message me on <a href="https://t.me/makakke4">Telegram</a>.</i></p>
+**Experience.** Backend developer intern at private companies (Bitrix24). Freelance website development.
+
+**Achievements.** 3rd place at the national hackathon of all NIS schools. 3rd place at the Shymkent Hub Smart City hackathon. 10+ hackathons, online CTFs, TryHackMe.
+
+**Stack.** Python, TypeScript, FastAPI, React/Next.js, PostgreSQL/Supabase, Docker, Rust/Anchor, three.js.
+
+**Education.** NIS Karatau, Shymkent. Kazakh, Russian, English.
