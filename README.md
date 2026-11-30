@@ -1,13 +1,13 @@
-<img src="banner.svg" width="100%" alt="Magzhan Koilybai — a live terminal: an SQL injection is blocked, traced, patched and re-tested"/>
-<p align="right"><sub>↑ a replay of how <a href="https://github.com/facei7505-droid/Aegis">Aegis</a> handles an attack</sub></p>
+<img src="banner.svg" width="100%" alt="Magzhan Koilybai — software engineer in AI and security; a young knight keeps the guard log"/>
+<p align="right"><sub>↑ the guard log replays how <a href="https://github.com/facei7505-droid/Aegis">Aegis</a> handles a real attack</sub></p>
 
 <p align="center">
-  <a href="mailto:facei7505@gmail.com"><img src="https://img.shields.io/badge/Email-0f1a2e?style=flat-square&logo=gmail&logoColor=2dd4bf" alt="Email"/></a>
-  <a href="https://t.me/makakke4"><img src="https://img.shields.io/badge/Telegram-0f1a2e?style=flat-square&logo=telegram&logoColor=2dd4bf" alt="Telegram"/></a>
-  <img src="https://img.shields.io/badge/open_to-pentest_·_SOC_·_backend_internships-0f1a2e?style=flat-square&labelColor=0b1020&color=134e4a" alt="Open to internships"/>
+  <a href="mailto:facei7505@gmail.com"><img src="https://img.shields.io/badge/Email-1f3654?style=flat-square&logo=gmail&logoColor=e9c58a" alt="Email"/></a>
+  <a href="https://t.me/makakke4"><img src="https://img.shields.io/badge/Telegram-1f3654?style=flat-square&logo=telegram&logoColor=e9c58a" alt="Telegram"/></a>
+  <img src="https://img.shields.io/badge/open_to-software_engineering_·_AI_·_security-2f6b5e?style=flat-square&labelColor=1f3654" alt="Open to software engineering, AI and security roles"/>
 </p>
 
-I build web products end to end. Lately I've been focused on defensive security: tools that spot an attack, find the vulnerable code, and fix it without waiting for a human.
+Software engineer working across AI and security. I build products end to end, from backend and web apps to LLM and ML pipelines. My focus now is AI that spots an attack, finds the vulnerable code, and fixes it without waiting for a human.
 
 ### `$ ls ~/projects --best`
 
@@ -68,7 +68,7 @@ A 3D real-time strategy game in the browser with heroes, an AI opponent, and onl
 
 <img src="https://skillicons.dev/icons?i=python,php,js,ts,react,nextjs,fastapi,postgres,supabase,docker,linux,rust,threejs,wordpress&theme=dark" alt="Skills"/>
 
-<sub>Security: Burp Suite · nmap · CTFs · TryHackMe &nbsp;|&nbsp; Work: Bitrix24 · 1C · CRM</sub>
+<sub>AI/ML: LLM APIs · scikit-learn · NLI · OCR &nbsp;|&nbsp; Security: Burp Suite · nmap · CTFs · TryHackMe &nbsp;|&nbsp; Work: Bitrix24 · 1C · CRM</sub>
 
 ### `$ tail achievements.log`
 
