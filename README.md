@@ -1,37 +1,78 @@
-### Magzhan Koilybai
+<img src="banner.svg" width="100%" alt="Magzhan Koilybai — security-focused full-stack developer"/>
 
-Security-focused full-stack developer from Shymkent, Kazakhstan.  
-I build tools that catch attacks and fix the vulnerable code on their own.
+<p align="center">
+  <a href="mailto:facei7505@gmail.com"><img src="https://img.shields.io/badge/Email-0f1a2e?style=flat-square&logo=gmail&logoColor=2dd4bf" alt="Email"/></a>
+  <a href="https://t.me/makakke4"><img src="https://img.shields.io/badge/Telegram-0f1a2e?style=flat-square&logo=telegram&logoColor=2dd4bf" alt="Telegram"/></a>
+  <img src="https://img.shields.io/badge/open_to-pentest_·_SOC_·_backend_internships-0f1a2e?style=flat-square&labelColor=0b1020&color=134e4a" alt="Open to internships"/>
+</p>
 
-[Email](mailto:facei7505@gmail.com) · [Telegram](https://t.me/makakke4) · open to internships in pentesting, SOC, and backend
+I build web products end to end. Lately I've been focused on defensive security: tools that spot an attack, find the vulnerable code, and fix it without waiting for a human.
 
----
+### Featured
 
-**Security**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **[Aegis](https://github.com/facei7505-droid/Aegis)**: self-healing application security. It blocks an attack, finds the line of code the attack went through, patches it, and re-runs the exploit to prove the fix works. Ships as an edge proxy for small-business sites. `Python` `Flask/Django/FastAPI` `libinjection` `OWASP CRS` `Claude`
-- **[AI-NIDS Research](https://github.com/facei7505-droid/AI-NIDS-Research)**: a reproducible audit of false alarms and evaluation artifacts in ML network intrusion detection (UNSW-NB15). Every result comes with executed benchmarks and hashes. `Python` `scikit-learn` `pytest` `CI`
-- **[ПРУФ · SafeNet KZ](https://github.com/facei7505-droid/maga-safe)**: a workspace for financial-fraud analysts. It finds paid giveaways, hidden casino ads, and pyramid schemes in KZ social media, links copies of the same scam evidence (OCR, perceptual hashing, MinHash), and builds case graphs. `FastAPI` `OCR` `NetworkX` `Telegram` `Chrome extension`
-- **[Qorgan](https://github.com/facei7505-droid/korgan)**: anti-fraud scoring for bank transfers. It combines the phone-call signal, in-app behavior, and scammer intel to decide whether to let a transfer through, ask the client, delay it, or stop it. `FastAPI` `PostgreSQL` `React` `aiogram`
+**🛡 [Aegis](https://github.com/facei7505-droid/Aegis)**<br/>
+Self-healing application security. Blocks an attack in under a millisecond, traces it to the vulnerable line, patches it, and re-runs the exploit to prove the fix.<br/>
+<sub>Python · libinjection · OWASP CRS · Claude</sub>
 
-**Products**
+</td>
+<td width="50%" valign="top">
 
-- **[Rastau](https://github.com/facei7505-droid/RASTAU.KZ)** · [demo](https://rastau-kz.vercel.app): city governments pay contractors only for work proven by verified on-site photos, with a hash-chained audit log. Built at the G-TON 2026 accelerator. `Preact` `Supabase` `PostgreSQL` `MediaPipe`
-- **[Holdback](https://github.com/facei7505-droid/HOLD-BACK)** · [demo](https://holdback-gamma.vercel.app): a keyless on-chain vault for construction retention money, deployed on devnet. Built at Solana Create Shymkent 2026 (Colosseum). `Rust` `Anchor` `Solana`
-- **[Ashen Kingdoms](https://github.com/facei7505-droid/LOTR)** · [play](https://facei7505-droid.github.io/LOTR/): a 3D real-time strategy game in the browser with online multiplayer, on a custom engine. `JavaScript` `three.js` `WebGL`
+**🏗 [Rastau](https://github.com/facei7505-droid/RASTAU.KZ)** · [demo](https://rastau-kz.vercel.app)<br/>
+City governments pay contractors only for work proven by verified on-site photos, with a tamper-evident audit log. G-TON 2026 accelerator.<br/>
+<sub>Preact · Supabase · PostgreSQL · MediaPipe</sub>
 
-**Team projects**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- **[SynapKor](https://github.com/arna0/synapk0r)**: a 3D career simulator (VentureHack 2026)
-- **[Senim](https://github.com/ruhahah/Senim)**: a fact-checker for AI answers in kk/ru/en (WIT Teens Hackathon)
-- **[second-team-hack](https://github.com/Bebdyshev/second-team-hack)**: the Go backend (auth, data models, API)
+**🔎 [ПРУФ · SafeNet KZ](https://github.com/facei7505-droid/maga-safe)**<br/>
+A workspace for fraud analysts. Finds scam giveaways, hidden casino ads, and pyramid schemes in KZ social media, then links the evidence into case graphs.<br/>
+<sub>FastAPI · OCR · perceptual hashing · NetworkX</sub>
 
----
+</td>
+<td width="50%" valign="top">
 
-**Experience.** Backend developer intern at private companies (Bitrix24). Freelance website development.
+**🔒 [Holdback](https://github.com/facei7505-droid/HOLD-BACK)** · [demo](https://holdback-gamma.vercel.app)<br/>
+A keyless Solana vault for construction retention money: a 95/5 split, partial defect freezes, and a permissionless release. Solana Create Shymkent / Colosseum 2026.<br/>
+<sub>Rust · Anchor · SPL Token-2022</sub>
 
-**Achievements.** 3rd place at the national hackathon of all NIS schools. 3rd place at the Shymkent Hub Smart City hackathon. 10+ hackathons, online CTFs, TryHackMe.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Stack.** Python, TypeScript, FastAPI, React/Next.js, PostgreSQL/Supabase, Docker, Rust/Anchor, three.js.
+**📞 [Qorgan](https://github.com/facei7505-droid/korgan)**<br/>
+Anti-fraud for bank transfers. Combines the phone-call signal, in-app behavior, and scammer intel to allow, question, delay, or stop a transfer.<br/>
+<sub>FastAPI · PostgreSQL · React · Telegram bot</sub>
 
-**Education.** NIS Karatau, Shymkent. Kazakh, Russian, English.
+</td>
+<td width="50%" valign="top">
+
+**🏰 [Ashen Kingdoms](https://github.com/facei7505-droid/LOTR)** · [play](https://facei7505-droid.github.io/LOTR/)<br/>
+A 3D real-time strategy game in the browser with heroes, an AI opponent, and online multiplayer, on a custom engine.<br/>
+<sub>JavaScript · three.js · WebGL · PWA</sub>
+
+</td>
+</tr>
+</table>
+
+<sub>Also: <a href="https://github.com/facei7505-droid/AI-NIDS-Research">AI-NIDS Research</a> (an audit of false alarms in ML intrusion detection) · team projects <a href="https://github.com/arna0/synapk0r">SynapKor</a>, <a href="https://github.com/ruhahah/Senim">Senim</a>, <a href="https://github.com/Bebdyshev/second-team-hack">second-team-hack</a></sub>
+
+### Toolbox
+
+<img src="https://skillicons.dev/icons?i=python,php,js,ts,react,nextjs,fastapi,postgres,supabase,docker,linux,rust,threejs,wordpress&theme=dark" alt="Skills"/>
+
+<sub>Security: Burp Suite · nmap · CTFs · TryHackMe &nbsp;|&nbsp; Work: Bitrix24 · 1C · CRM</sub>
+
+### Highlights
+
+- 🥉 3rd place at the national hackathon of all NIS schools
+- 🥉 3rd place at the Shymkent Hub Smart City hackathon
+- 🏁 10+ hackathons and accelerators: Colosseum, G-TON, VentureHack, SafeNet KZ
+- 💼 Backend developer intern (Bitrix24) and freelance web development
+- 🎓 NIS Karatau · Kazakh, Russian, English
