@@ -1,4 +1,5 @@
-<img src="banner.svg" width="100%" alt="Magzhan Koilybai — security-focused full-stack developer"/>
+<img src="banner.svg" width="100%" alt="Magzhan Koilybai — a live terminal: an SQL injection is blocked, traced, patched and re-tested"/>
+<p align="right"><sub>↑ a replay of how <a href="https://github.com/facei7505-droid/Aegis">Aegis</a> handles an attack</sub></p>
 
 <p align="center">
   <a href="mailto:facei7505@gmail.com"><img src="https://img.shields.io/badge/Email-0f1a2e?style=flat-square&logo=gmail&logoColor=2dd4bf" alt="Email"/></a>
@@ -8,7 +9,7 @@
 
 I build web products end to end. Lately I've been focused on defensive security: tools that spot an attack, find the vulnerable code, and fix it without waiting for a human.
 
-### Featured
+### `$ ls ~/projects --best`
 
 <table>
 <tr>
@@ -63,13 +64,13 @@ A 3D real-time strategy game in the browser with heroes, an AI opponent, and onl
 
 <sub>Also: <a href="https://github.com/facei7505-droid/AI-NIDS-Research">AI-NIDS Research</a> (an audit of false alarms in ML intrusion detection) · team projects <a href="https://github.com/arna0/synapk0r">SynapKor</a>, <a href="https://github.com/ruhahah/Senim">Senim</a>, <a href="https://github.com/Bebdyshev/second-team-hack">second-team-hack</a></sub>
 
-### Toolbox
+### `$ cat stack.txt`
 
 <img src="https://skillicons.dev/icons?i=python,php,js,ts,react,nextjs,fastapi,postgres,supabase,docker,linux,rust,threejs,wordpress&theme=dark" alt="Skills"/>
 
 <sub>Security: Burp Suite · nmap · CTFs · TryHackMe &nbsp;|&nbsp; Work: Bitrix24 · 1C · CRM</sub>
 
-### Highlights
+### `$ tail achievements.log`
 
 - 🥉 3rd place at the national hackathon of all NIS schools
 - 🥉 3rd place at the Shymkent Hub Smart City hackathon
