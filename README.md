@@ -1,5 +1,4 @@
-<img src="banner.svg" width="100%" alt="Magzhan Koilybai — software engineer in AI and security; a young knight keeps the guard log"/>
-<p align="right"><sub>↑ the guard log replays how <a href="https://github.com/facei7505-droid/Aegis">Aegis</a> handles a real attack</sub></p>
+<img src="banner.svg" width="100%" alt="Magzhan Koilybai — a young knight standing on a hill at dusk"/>
 
 <p align="center">
   <a href="mailto:facei7505@gmail.com"><img src="https://img.shields.io/badge/Email-1f3654?style=flat-square&logo=gmail&logoColor=e9c58a" alt="Email"/></a>
@@ -7,9 +6,9 @@
   <img src="https://img.shields.io/badge/open_to-software_engineering_·_AI_·_security-2f6b5e?style=flat-square&labelColor=1f3654" alt="Open to software engineering, AI and security roles"/>
 </p>
 
-Software engineer working across AI and security. I build products end to end, from backend and web apps to LLM and ML pipelines. My focus now is AI that spots an attack, finds the vulnerable code, and fixes it without waiting for a human.
+Software engineer from Shymkent. I build products end to end: web apps, AI tools, games, and security software. Most of them started at hackathons and grew from there.
 
-### `$ ls ~/projects --best`
+### ✦ Featured projects
 
 <table>
 <tr>
@@ -31,9 +30,9 @@ City governments pay contractors only for work proven by verified on-site photos
 <tr>
 <td width="50%" valign="top">
 
-**🔎 [ПРУФ · SafeNet KZ](https://github.com/facei7505-droid/maga-safe)**<br/>
-A workspace for fraud analysts. Finds scam giveaways, hidden casino ads, and pyramid schemes in KZ social media, then links the evidence into case graphs.<br/>
-<sub>FastAPI · OCR · perceptual hashing · NetworkX</sub>
+**🏰 [Ashen Kingdoms](https://github.com/facei7505-droid/LOTR)** · [play](https://facei7505-droid.github.io/LOTR/)<br/>
+A 3D real-time strategy game in the browser with heroes, an AI opponent, and online multiplayer, on a custom engine.<br/>
+<sub>JavaScript · three.js · WebGL · PWA</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -47,16 +46,16 @@ A keyless Solana vault for construction retention money: a 95/5 split, partial d
 <tr>
 <td width="50%" valign="top">
 
-**📞 [Qorgan](https://github.com/facei7505-droid/korgan)**<br/>
-Anti-fraud for bank transfers. Combines the phone-call signal, in-app behavior, and scammer intel to allow, question, delay, or stop a transfer.<br/>
-<sub>FastAPI · PostgreSQL · React · Telegram bot</sub>
+**🔎 [ПРУФ · SafeNet KZ](https://github.com/facei7505-droid/maga-safe)**<br/>
+A workspace for fraud analysts. Finds scam giveaways, hidden casino ads, and pyramid schemes in KZ social media, then links the evidence into case graphs.<br/>
+<sub>FastAPI · OCR · perceptual hashing · NetworkX</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**🏰 [Ashen Kingdoms](https://github.com/facei7505-droid/LOTR)** · [play](https://facei7505-droid.github.io/LOTR/)<br/>
-A 3D real-time strategy game in the browser with heroes, an AI opponent, and online multiplayer, on a custom engine.<br/>
-<sub>JavaScript · three.js · WebGL · PWA</sub>
+**📞 [Qorgan](https://github.com/facei7505-droid/korgan)**<br/>
+Anti-fraud for bank transfers. Combines the phone-call signal, in-app behavior, and scammer intel to allow, question, delay, or stop a transfer.<br/>
+<sub>FastAPI · PostgreSQL · React · Telegram bot</sub>
 
 </td>
 </tr>
@@ -64,13 +63,13 @@ A 3D real-time strategy game in the browser with heroes, an AI opponent, and onl
 
 <sub>Also: <a href="https://github.com/facei7505-droid/AI-NIDS-Research">AI-NIDS Research</a> (an audit of false alarms in ML intrusion detection) · team projects <a href="https://github.com/arna0/synapk0r">SynapKor</a>, <a href="https://github.com/ruhahah/Senim">Senim</a>, <a href="https://github.com/Bebdyshev/second-team-hack">second-team-hack</a></sub>
 
-### `$ cat stack.txt`
+### ✦ Toolbox
 
 <img src="https://skillicons.dev/icons?i=python,php,js,ts,react,nextjs,fastapi,postgres,supabase,docker,linux,rust,threejs,wordpress&theme=dark" alt="Skills"/>
 
 <sub>AI/ML: LLM APIs · scikit-learn · NLI · OCR &nbsp;|&nbsp; Security: Burp Suite · nmap · CTFs · TryHackMe &nbsp;|&nbsp; Work: Bitrix24 · 1C · CRM</sub>
 
-### `$ tail achievements.log`
+### ✦ Highlights
 
 - 🥉 3rd place at the national hackathon of all NIS schools
 - 🥉 3rd place at the Shymkent Hub Smart City hackathon
