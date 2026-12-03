@@ -1,4 +1,4 @@
-# 𝙃𝙚𝙡𝙡𝙤, 𝙄'𝙢 𝙈𝙖𝙜𝙯𝙝𝙖𝙣 𝙆𝙤𝙞𝙡𝙮𝙗𝙖𝙞
+# 𝙃𝙚𝙡𝙡𝙤, 𝙄'𝙢 𝙈𝙖𝙜𝙯𝙝𝙖n
 
 [![](https://img.shields.io/badge/-@makakke4-%2326A5E4?style=flat-square&logo=telegram&logoColor=ffffff)](https://t.me/makakke4)
 [![](https://img.shields.io/badge/-facei7505@gmail.com-%23EA4335?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:facei7505@gmail.com)
